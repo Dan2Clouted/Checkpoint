@@ -2,6 +2,13 @@
   "name": "project-shared-bookmarks",
   "version": "1.0.0",
   "scripts": {
-    "test": "node example.test.js"
+    "test": "node --experimental-vm-modules node_modules/jest-cli/bin/jest.js Project-Shared-Bookmarks/bookmarks.test.js"
+  },
+  "type": "module",
+  "jest": {
+    "experimental-vm-modules": true
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
   }
 }
